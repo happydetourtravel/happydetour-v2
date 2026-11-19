@@ -1,6 +1,7 @@
 // Holiday Sailings 2027 (Thanksgiving, Christmas, New Year's) on Virgin Voyages.
 // To add a price later, fill in "price" with the per-person amount, like "$945".
-// Leave it as "" and the card shows "Text Eric for current pricing" instead.
+// Leave it as "" and the card shows "Text Eric for current pricing" and a "Browse This Sailing" button instead.
+// Once a price is added, the button switches to "Book This Sailing" on its own.
 
 const FM = "https://www.virginvoyages.com/book/voyage-planner/find-a-voyage?cabins=1&currencyCode=USD&agentId=278796&agencyId=589&bookingChannel=FMLINK";
 const bookLink = (date: string) => `${FM}&dateFrom=${date}&dateTo=${date}`;
@@ -131,7 +132,7 @@ export default function HolidaySailings2027() {
                       <p style={{ color: "#6B7280", fontSize: "13px", fontWeight: "600", margin: "0 0 12px 0" }}>Text Eric for current pricing</p>
                     )}
                     <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
-                      <a href={s.link || bookLink(s.date)} target="_blank" rel="noopener noreferrer" style={{ flex: "1 1 140px", textAlign: "center", backgroundColor: "#CC0000", color: "white", padding: "11px 14px", borderRadius: "8px", textDecoration: "none", fontWeight: "700", fontSize: "14px" }}>Book This Sailing</a>
+                      <a href={s.link || bookLink(s.date)} target="_blank" rel="noopener noreferrer" style={{ flex: "1 1 140px", textAlign: "center", backgroundColor: "#CC0000", color: "white", padding: "11px 14px", borderRadius: "8px", textDecoration: "none", fontWeight: "700", fontSize: "14px" }}>{s.price ? "Book This Sailing" : "Browse This Sailing"}</a>
                       <a href="sms:6308231253" style={{ flex: "1 1 180px", textAlign: "center", backgroundColor: "#F9FAFB", color: "#007298", border: "1px solid #E5E7EB", padding: "10px 14px", borderRadius: "8px", textDecoration: "none", fontWeight: "600", fontSize: "14px" }}>Text Eric: 630-823-1253</a>
                     </div>
                   </div>
