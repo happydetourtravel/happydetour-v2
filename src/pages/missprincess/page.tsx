@@ -8,7 +8,7 @@ type Sailing = {
   dates: string
   port: string
   price: string
-  wasPrice?: string
+  perNight: string
   stops: Stop[]
   why: string
   perks: string[]
@@ -28,8 +28,8 @@ const sailings: Sailing[] = [
     nights: '5 nights',
     dates: 'Wednesday, December 30, 2026 to Monday, January 4, 2027',
     port: 'Miami',
-    price: '$3,662',
-    wasPrice: '$5,964',
+    price: '$4,143',
+    perNight: 'about $829 a night',
     badges: [{ text: 'Lowest price', amber: true }, { text: 'Shortest trip' }],
     stops: [
       { name: 'Miami' },
@@ -47,8 +47,8 @@ const sailings: Sailing[] = [
     nights: '7 nights',
     dates: 'Saturday, December 26, 2026 to Saturday, January 2, 2027',
     port: 'San Juan, Puerto Rico',
-    price: '$3,783',
-    wasPrice: '$6,200',
+    price: '$4,184',
+    perNight: 'about $598 a night',
     badges: [{ text: 'Most islands', amber: true }, { text: 'Leaves from San Juan' }],
     stops: [
       { name: 'San Juan' },
@@ -63,32 +63,13 @@ const sailings: Sailing[] = [
     perks: ['$200 Bar Tab when you book with me'],
   },
   {
-    ship: 'Resilient Lady',
-    title: 'Western Caribbean & Bimini New Year’s',
-    nights: '7 nights',
-    dates: 'Sunday, December 27, 2026 to Sunday, January 3, 2027',
-    port: 'Miami',
-    price: '$4,314',
-    wasPrice: '$7,034',
-    badges: [{ text: 'Beach club day' }, { text: 'Full week' }],
-    stops: [
-      { name: 'Miami' },
-      { name: 'George Town', note: 'Grand Cayman' },
-      { name: 'Ocho Rios', note: 'Jamaica' },
-      { name: 'The Beach Club at Bimini', note: 'Virgin’s private beach club' },
-      { name: 'Miami' },
-    ],
-    why: 'A relaxed full week with Grand Cayman, Jamaica and a beach day at Bimini. More sea time means more hammock time on your Sea Terrace.',
-    perks: ['$200 Bar Tab when you book with me'],
-  },
-  {
     ship: 'Brilliant Lady',
     title: 'Eastern Caribbean & Bimini New Year’s',
     nights: '10 nights',
     dates: 'Monday, December 28, 2026 to Thursday, January 7, 2027',
     port: 'Miami',
-    price: '$4,622',
-    wasPrice: '$7,537',
+    price: '$4,852',
+    perNight: 'about $485 a night',
     badges: [{ text: 'Extra $200 Sailor Loot', amber: true }, { text: 'Newest ship' }, { text: 'Longest trip' }],
     special: true,
     stops: [
@@ -105,11 +86,48 @@ const sailings: Sailing[] = [
   },
 ]
 
+// Sooner option, not New Year's
+const soonerSailing: Sailing = {
+  ship: 'Resilient Lady',
+  title: 'Western Caribbean & Bimini Beach Club',
+  nights: '6 nights',
+  dates: 'Sunday, December 13 to Saturday, December 19, 2026',
+  port: 'Miami',
+  price: '$1,364',
+  perNight: 'about $227 a night',
+  badges: [{ text: 'Best price by far', amber: true }, { text: 'Sails in 11 days' }],
+  special: true,
+  stops: [
+    { name: 'Miami' },
+    { name: 'At sea' },
+    { name: 'George Town', note: 'Grand Cayman' },
+    { name: 'Ocho Rios', note: 'Jamaica' },
+    { name: 'At sea' },
+    { name: 'The Beach Club at Bimini', note: 'Virgin\u2019s private beach club' },
+    { name: 'Miami' },
+  ],
+  why: 'If the trip matters more to you than the date, this one is hard to beat. Same Sea Terrace with the hammock, six nights, and a fraction of the New Year\u2019s price. You\u2019d be home in plenty of time for the holidays.',
+  perks: ['$100 Sailor Loot when you book with me (Essential fare or higher)'],
+}
+
+// More Resilient Lady sailings with $100 Sailor Loot (Sea Terrace, Essential or higher)
+const moreSailings = [
+  { date: 'Sun, Jan 3, 2027', nights: '7', route: 'Eastern Caribbean & Bimini Beach Club' },
+  { date: 'Sun, Jan 10, 2027', nights: '6', route: 'Western Caribbean & Bimini Beach Club' },
+  { date: 'Sat, Jan 16, 2027', nights: '8', route: 'Western Caribbean & Bimini Beach Club' },
+  { date: 'Sun, Jan 24, 2027', nights: '6', route: 'Eastern Caribbean Cruise' },
+  { date: 'Sat, Jan 30, 2027', nights: '8', route: 'Eastern Caribbean & Bimini Beach Club' },
+  { date: 'Sun, Feb 7, 2027', nights: '7', route: 'Western Caribbean & Bimini Beach Club' },
+  { date: 'Sun, Feb 21, 2027', nights: '7', route: 'Western Caribbean & Bimini Beach Club' },
+  { date: 'Sun, Feb 28, 2027', nights: '7', route: 'Western Caribbean & Bimini Beach Club' },
+  { date: 'Sun, Mar 7, 2027', nights: '6', route: 'Western Caribbean & Bimini Beach Club' },
+  { date: 'Sat, Mar 13, 2027', nights: '8', route: 'Western Caribbean & Bimini Beach Club' },
+]
+
 const quickLook = [
-  { ship: 'Scarlet Lady', when: 'Dec 30 to Jan 4', from: 'Miami', nights: '5', price: '$3,662', bonus: '$200 Bar Tab' },
-  { ship: 'Valiant Lady', when: 'Dec 26 to Jan 2', from: 'San Juan', nights: '7', price: '$3,783', bonus: '$200 Bar Tab' },
-  { ship: 'Resilient Lady', when: 'Dec 27 to Jan 3', from: 'Miami', nights: '7', price: '$4,314', bonus: '$200 Bar Tab' },
-  { ship: 'Brilliant Lady', when: 'Dec 28 to Jan 7', from: 'Miami', nights: '10', price: '$4,622', bonus: '$200 Bar Tab + $200 Sailor Loot', top: true },
+  { ship: 'Scarlet Lady', when: 'Dec 30 to Jan 4', from: 'Miami', nights: '5', price: '$4,143', night: '~$829', bonus: '$200 Bar Tab' },
+  { ship: 'Valiant Lady', when: 'Dec 26 to Jan 2', from: 'San Juan', nights: '7', price: '$4,184', night: '~$598', bonus: '$200 Bar Tab' },
+  { ship: 'Brilliant Lady', when: 'Dec 28 to Jan 7', from: 'Miami', nights: '10', price: '$4,852', night: '~$485', bonus: '$200 Bar Tab + $200 Sailor Loot', top: true },
 ]
 // ===== END PRICES =====
 
@@ -138,6 +156,8 @@ const css = `
   .mp-sub{color:var(--soft);font-size:16px;margin-bottom:24px !important;max-width:700px}
   .mp-note{background:#fff;border-radius:20px;padding:28px;box-shadow:0 4px 20px rgba(0,0,0,.05);border-left:6px solid var(--amber);margin-top:-30px;position:relative;z-index:2}
   .mp-note p+p{margin-top:10px}
+  .mp-heads{background:var(--amber-soft);border:2px solid var(--amber);color:#78350F;border-radius:16px;padding:16px 20px;margin-top:24px;font-size:16px}
+  .mp-heads b{color:#92400E}
   .mp-sig{font-weight:700;color:var(--red)}
   .mp-perks{display:grid;grid-template-columns:1fr 1fr;gap:18px}
   .mp-perk{background:#fff;border-radius:20px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,.05);border-top:6px solid var(--red)}
@@ -205,6 +225,51 @@ const css = `
   @media (max-width:760px){.mp-card{grid-template-columns:1fr}.mp-grid3,.mp-perks,.mp-later-grid{grid-template-columns:1fr}}
 `
 
+function SailingCard({ s }: { s: Sailing }) {
+  return (
+    <article className={s.special ? 'mp-card mp-special' : 'mp-card'}>
+      <div className="mp-side">
+        <div>
+          <div className="mp-line">Virgin Voyages</div>
+          <div className="mp-ship">{s.ship}</div>
+          <div className="mp-pp" style={{ marginTop: 6 }}>{s.nights} from {s.port}</div>
+        </div>
+        <div>
+          <div className="mp-from">Your solo price, Essential fare</div>
+          <div className="mp-big">{s.price}</div>
+          <div className="mp-pp" style={{ marginTop: 4 }}>{s.perNight}</div>
+        </div>
+      </div>
+      <div className="mp-body">
+        <div className="mp-badges">
+          {s.badges.map((b) => (
+            <span key={b.text} className={b.amber ? 'mp-badge mp-amber' : 'mp-badge'}>{b.text}</span>
+          ))}
+        </div>
+        <h3>{s.title}</h3>
+        <div className="mp-dates">{s.dates}</div>
+        <div className="mp-route">
+          {s.stops.map((stop, i) => (
+            <span key={`${stop.name}-${i}`} style={{ display: 'contents' }}>
+              {i > 0 && <span className="mp-arrow">→</span>}
+              <span className={stop.nye ? 'mp-stop mp-nye' : 'mp-stop'}>
+                {stop.name}
+                {stop.note && <small>{stop.note}</small>}
+              </span>
+            </span>
+          ))}
+        </div>
+        <p className="mp-why"><strong>Why it's on the list:</strong> {s.why}</p>
+        <div className="mp-perklist">
+          {s.perks.map((p, i) => (
+            <div key={p} className={i > 0 ? 'mp-pchip mp-gold' : 'mp-pchip'}>🎁 {p}</div>
+          ))}
+        </div>
+      </div>
+    </article>
+  )
+}
+
 export default function MissPrincessPage() {
   useEffect(() => {
     document.title = 'Your New Year’s Virgin Voyage | Happy Detour Travel'
@@ -227,12 +292,12 @@ export default function MissPrincessPage() {
         <div className="mp-wrap">
           <span className="mp-eyebrow">Hand picked for Miss Princess 👑</span>
           <h1>Ring in 2027 on Your Sea Terrace</h1>
-          <p>Four Virgin Voyages New Year's sailings with a balcony and red hammock, plus one very special option if you're open to waiting a year.</p>
+          <p>Three Virgin Voyages New Year's sailings with a balcony and red hammock, plus one very special option if you're open to waiting a year.</p>
           <div className="mp-facts">
             <div className="mp-fact">👑 Solo sailor</div>
             <div className="mp-fact">🛏️ Sea Terrace with hammock</div>
             <div className="mp-fact">🎆 New Year's Eve at sea</div>
-            <div className="mp-fact">🍸 $200 Bar Tab on every sailing</div>
+            <div className="mp-fact">🎁 Bonus perks from me on every sailing</div>
           </div>
         </div>
       </header>
@@ -241,8 +306,12 @@ export default function MissPrincessPage() {
         <div className="mp-note">
           <p>Hi Miss Princess! Thank you so much for thinking of me. It really means a lot.</p>
           <p>I'm so glad you're still making this solo trip happen, and New Year's Eve on Virgin is a great way to do it. I pulled every New Year's sailing that still has Sea Terrace cabins, and I added a little something extra from me on each one.</p>
-          <p>Take a look, see what feels right, and text me with any questions. No pressure at all.</p>
+          <p>Take a look, see what feels right, and text me with any questions.</p>
           <p className="mp-sig">Eric, Happy Detour Travel</p>
+        </div>
+
+        <div className="mp-heads">
+          <b>⏳ A quick heads up:</b> Sea Terrace cabins on these New Year's sailings are almost gone. A couple of categories have already sold out, so if one of these feels right, I'd act soon and let me know so we can grab your cabin.
         </div>
 
         <section className="mp-section">
@@ -251,7 +320,7 @@ export default function MissPrincessPage() {
           <div className="mp-perks">
             <div className="mp-perk">
               <div className="mp-perk-amt">$200</div>
-              <h3>Bar Tab on every sailing</h3>
+              <h3>Bar Tab on every New Year's sailing</h3>
               <p>Cheers to the new year. Use it for cocktails, Champagne at midnight, or anything at the bars on board.</p>
             </div>
             <div className="mp-perk mp-gold">
@@ -264,11 +333,11 @@ export default function MissPrincessPage() {
 
         <section className="mp-section" style={{ paddingTop: 0 }}>
           <h2>Quick look</h2>
-          <p className="mp-sub">Sorted from lowest starting price. All prices are for a Sea Terrace cabin.</p>
+          <p className="mp-sub">Your solo price for a forward or aft Sea Terrace on the Essential fare, the one I recommend. It lets you cancel for a cruise credit, and dining reservations open 45 days out.</p>
           <div className="mp-table-wrap">
             <table>
               <thead>
-                <tr><th>Ship</th><th>Dates</th><th>From</th><th>Nights</th><th>Sea Terrace</th><th>My bonus</th></tr>
+                <tr><th>Ship</th><th>Dates</th><th>From</th><th>Nights</th><th>Your price</th><th>Per night</th><th>My bonus</th></tr>
               </thead>
               <tbody>
                 {quickLook.map((row) => (
@@ -278,6 +347,7 @@ export default function MissPrincessPage() {
                     <td>{row.from}</td>
                     <td>{row.nights}</td>
                     <td><span className="mp-price">{row.price}</span></td>
+                    <td>{row.night}</td>
                     <td>{row.bonus}</td>
                   </tr>
                 ))}
@@ -290,50 +360,39 @@ export default function MissPrincessPage() {
           <h2>A closer look at each one</h2>
           <p className="mp-sub">Where you'll go, and who each sailing is a good fit for.</p>
           <div className="mp-cards">
-            {sailings.map((s) => (
-              <article key={s.ship} className={s.special ? 'mp-card mp-special' : 'mp-card'}>
-                <div className="mp-side">
-                  <div>
-                    <div className="mp-line">Virgin Voyages</div>
-                    <div className="mp-ship">{s.ship}</div>
-                    <div className="mp-pp" style={{ marginTop: 6 }}>{s.nights} from {s.port}</div>
-                  </div>
-                  <div>
-                    <div className="mp-from">Sea Terrace from</div>
-                    {s.wasPrice && <div className="mp-was">{s.wasPrice}</div>}
-                    <div className="mp-big">{s.price}</div>
-                  </div>
-                </div>
-                <div className="mp-body">
-                  <div className="mp-badges">
-                    {s.badges.map((b) => (
-                      <span key={b.text} className={b.amber ? 'mp-badge mp-amber' : 'mp-badge'}>{b.text}</span>
-                    ))}
-                  </div>
-                  <h3>{s.title}</h3>
-                  <div className="mp-dates">{s.dates}</div>
-                  <div className="mp-route">
-                    {s.stops.map((stop, i) => (
-                      <span key={`${stop.name}-${i}`} style={{ display: 'contents' }}>
-                        {i > 0 && <span className="mp-arrow">→</span>}
-                        <span className={stop.nye ? 'mp-stop mp-nye' : 'mp-stop'}>
-                          {stop.name}
-                          {stop.note && <small>{stop.note}</small>}
-                        </span>
-                      </span>
-                    ))}
-                  </div>
-                  <p className="mp-why"><strong>Why it's on the list:</strong> {s.why}</p>
-                  <div className="mp-perklist">
-                    {s.perks.map((p, i) => (
-                      <div key={p} className={i > 0 ? 'mp-pchip mp-gold' : 'mp-pchip'}>🎁 {p}</div>
-                    ))}
-                  </div>
-                </div>
-              </article>
-            ))}
+            {sailings.map((s) => <SailingCard key={s.ship} s={s} />)}
           </div>
           <p className="mp-legend"><span>Highlighted stops</span> show where you'll be at midnight on New Year's Eve, when listed.</p>
+        </section>
+
+        <section className="mp-section" style={{ paddingTop: 0 }}>
+          <h2>Want to go sooner for a lot less?</h2>
+          <p className="mp-sub">Not New Year's, but too good not to share. Your solo price for a forward or aft Sea Terrace on the Essential fare.</p>
+          <div className="mp-cards">
+            <SailingCard s={soonerSailing} />
+          </div>
+        </section>
+
+        <section className="mp-section" style={{ paddingTop: 0 }}>
+          <h2>More dates on Resilient Lady</h2>
+          <p className="mp-sub">Prefer the new year itself, or a little later? Every one of these sails round trip from Miami, and each comes with $100 Sailor Loot from me when you book a Sea Terrace on the Essential fare or higher. Text me a date and I'll pull your solo price.</p>
+          <div className="mp-table-wrap">
+            <table>
+              <thead>
+                <tr><th>Sails</th><th>Nights</th><th>Sailing</th><th>My bonus</th></tr>
+              </thead>
+              <tbody>
+                {moreSailings.map((row) => (
+                  <tr key={row.date}>
+                    <td><b>{row.date}</b></td>
+                    <td>{row.nights}</td>
+                    <td>{row.route}</td>
+                    <td><span className="mp-price">$100 Sailor Loot</span></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section className="mp-section" style={{ paddingTop: 0 }}>
@@ -374,7 +433,7 @@ export default function MissPrincessPage() {
             </div>
             <p className="mp-contact-text">Text: 630-823-1253 · Email: eric@happydetour.com</p>
           </div>
-          <p className="mp-fine">Prices shown are starting Sea Terrace fares from Virgin Voyages as of December 2, 2026. They are not quotes and are not guaranteed. Your solo fare, taxes, fees and gratuities will be confirmed with you before booking. The $200 Bar Tab applies to Sea Terrace or higher. The extra $200 Sailor Loot applies only to the December 28, 2026 Brilliant Lady sailing booked on an Essential or Premium fare. Itineraries can change.</p>
+          <p className="mp-fine">Prices shown are solo Essential fares for a forward or aft Sea Terrace, checked with Virgin Voyages on December 2, 2026. Central Sea Terraces run about $50 more. Prices and availability change daily and are not guaranteed. Gratuities are a separate charge, and your final total will be confirmed with you before booking. The $200 Bar Tab applies to Sea Terrace or higher. The extra $200 Sailor Loot applies only to the December 28, 2026 Brilliant Lady sailing booked on an Essential or Premium fare. The $100 Sailor Loot applies only to the Resilient Lady sailings listed on this page, for a Sea Terrace or higher booked on an Essential or Premium fare. Itineraries can change.</p>
         </section>
       </main>
     </div>
