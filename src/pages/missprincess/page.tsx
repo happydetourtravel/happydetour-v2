@@ -223,6 +223,52 @@ const css = `
   .mp-contact-text{margin-top:16px !important;font-size:14px}
   .mp-fine{font-size:13px;color:var(--soft);margin-top:24px !important}
   @media (max-width:760px){.mp-card{grid-template-columns:1fr}.mp-grid3,.mp-perks,.mp-later-grid{grid-template-columns:1fr}}
+  @media (max-width:640px){
+    .mp-wrap{padding:0 14px}
+    .mp-hero{padding:36px 0 60px}
+    .mp-hero p{font-size:16px}
+    .mp-facts{gap:8px;margin-top:18px}
+    .mp-fact{font-size:13px;padding:6px 10px}
+    .mp-note{padding:20px;margin-top:-26px}
+    .mp-heads{padding:14px 16px;font-size:15px}
+    .mp-section{padding:28px 0}
+    .mp-sub{font-size:15px;margin-bottom:18px !important}
+    .mp-perk{padding:20px}
+    .mp-perk-amt{font-size:30px}
+    .mp-side{padding:20px;flex-direction:row;align-items:flex-end;flex-wrap:wrap;gap:12px}
+    .mp-ship{font-size:22px}
+    .mp-big{font-size:30px}
+    .mp-body{padding:20px}
+    .mp-body h3{font-size:18px}
+    .mp-dates{font-size:14px}
+    .mp-route{gap:4px}
+    .mp-stop{font-size:13px;padding:5px 8px}
+    .mp-pchip{font-size:13px;width:100%}
+    .mp-later{padding:24px 18px;border-radius:20px}
+    .mp-tip{padding:18px}
+    .mp-cta{padding:28px 18px;border-radius:20px}
+    .mp-btns{flex-direction:column}
+    .mp-btn{width:100%;text-align:center}
+    .mp-table-wrap{overflow:visible;background:transparent;box-shadow:none;border-radius:0}
+    .mp-table-wrap table{min-width:0}
+    .mp-table-wrap thead{display:none}
+    .mp-table-wrap tbody,.mp-table-wrap tr,.mp-table-wrap td{display:block;width:100%}
+    .mp-table-wrap tr{background:#fff;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.06);margin-bottom:12px;overflow:hidden}
+    .mp-table-wrap tr.mp-top{background:var(--amber-soft);box-shadow:0 0 0 2px var(--amber)}
+    .mp-table-wrap tr.mp-top td{background:transparent}
+    .mp-table-wrap td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:10px 16px;text-align:right;font-size:15px}
+    .mp-table-wrap td::before{content:attr(data-label);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--soft);text-align:left;flex-shrink:0}
+    .mp-table-wrap tr td:last-child{border-bottom:none}
+    .mp-table-wrap td:first-child{background:var(--red);color:#fff}
+    .mp-table-wrap td:first-child::before{color:rgba(255,255,255,.8)}
+    .mp-table-wrap tr.mp-top td:first-child{background:#B45309}
+    .mp-compact tr{padding:12px 16px;margin-bottom:10px}
+    .mp-compact td,.mp-compact td:first-child{display:inline;width:auto;padding:0;border:none;background:transparent;color:var(--text);text-align:left;font-size:14px}
+    .mp-compact td::before,.mp-compact td:first-child::before{content:none}
+    .mp-compact td:first-child{display:block;font-size:16px;color:var(--red)}
+    .mp-compact td:nth-child(2)::after{content:" nights · "}
+    .mp-compact td:nth-child(4){display:block;margin-top:4px}
+  }
 `
 
 function SailingCard({ s }: { s: Sailing }) {
@@ -342,13 +388,13 @@ export default function MissPrincessPage() {
               <tbody>
                 {quickLook.map((row) => (
                   <tr key={row.ship} className={row.top ? 'mp-top' : undefined}>
-                    <td><b>{row.ship}</b></td>
-                    <td>{row.when}</td>
-                    <td>{row.from}</td>
-                    <td>{row.nights}</td>
-                    <td><span className="mp-price">{row.price}</span></td>
-                    <td>{row.night}</td>
-                    <td>{row.bonus}</td>
+                    <td data-label="Ship"><b>{row.ship}</b></td>
+                    <td data-label="Dates">{row.when}</td>
+                    <td data-label="From">{row.from}</td>
+                    <td data-label="Nights">{row.nights}</td>
+                    <td data-label="Your price"><span className="mp-price">{row.price}</span></td>
+                    <td data-label="Per night">{row.night}</td>
+                    <td data-label="My bonus">{row.bonus}</td>
                   </tr>
                 ))}
               </tbody>
@@ -376,7 +422,7 @@ export default function MissPrincessPage() {
         <section className="mp-section" style={{ paddingTop: 0 }}>
           <h2>More dates on Resilient Lady</h2>
           <p className="mp-sub">Prefer the new year itself, or a little later? Every one of these sails round trip from Miami, and each comes with $100 Sailor Loot from me when you book a Sea Terrace on the Essential fare or higher. Text me a date and I'll pull your solo price.</p>
-          <div className="mp-table-wrap">
+          <div className="mp-table-wrap mp-compact">
             <table>
               <thead>
                 <tr><th>Sails</th><th>Nights</th><th>Sailing</th><th>My bonus</th></tr>
@@ -384,10 +430,10 @@ export default function MissPrincessPage() {
               <tbody>
                 {moreSailings.map((row) => (
                   <tr key={row.date}>
-                    <td><b>{row.date}</b></td>
-                    <td>{row.nights}</td>
-                    <td>{row.route}</td>
-                    <td><span className="mp-price">$100 Sailor Loot</span></td>
+                    <td data-label="Sails"><b>{row.date}</b></td>
+                    <td data-label="Nights">{row.nights}</td>
+                    <td data-label="Sailing">{row.route}</td>
+                    <td data-label="My bonus"><span className="mp-price">$100 Sailor Loot</span></td>
                   </tr>
                 ))}
               </tbody>
