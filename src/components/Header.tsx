@@ -206,7 +206,7 @@ export default function Header() {
               </p>
             </div>
             <div style={{ padding: '24px 28px 28px' }}>
-                            <a
+              <a
                 href="https://app.tern.travel/public/forms/RISMEb8CqytMM0izIMAprw/responses/new"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -214,6 +214,7 @@ export default function Header() {
               >
                 Get first dibs on cruise deals
               </a>
+              <p style={{ color: '#9CA3AF', fontSize: '11px', textAlign: 'center', margin: '12px 0 0 0' }}>
                 No selling your info. Unsubscribe anytime.
               </p>
             </div>
