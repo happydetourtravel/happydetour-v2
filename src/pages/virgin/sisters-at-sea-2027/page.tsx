@@ -225,7 +225,7 @@ export default function SistersAtSea2027() {
               <p style={{ color: "#BAE6FD", fontSize: "14px", margin: 0, lineHeight: "1.5" }}>Get first dibs on cruise deals and honest travel tips from someone actually in your corner. No spam. Just good stuff.</p>
             </div>
             <div style={{ padding: "24px 28px 28px" }}>
-              <iframe src="https://preview.mailerlite.io/forms/2458736/190757326102202283/share" style={{ width: "100%", height: "300px", border: "none", borderRadius: "8px" }} title="Join the Happy Detour Travel mailing list" />
+              <iframe src="https://app.tern.travel/public/forms/RISMEb8CqytMM0izIMAprw/responses/new" style={{ width: "100%", height: "300px", border: "none", borderRadius: "8px" }} title="Join the Happy Detour Travel mailing list" />
               <p style={{ color: "#9CA3AF", fontSize: "11px", textAlign: "center", margin: "12px 0 0 0" }}>No selling your info. Unsubscribe anytime.</p>
             </div>
           </div>
