@@ -61,6 +61,10 @@ export default function MiamiMoroccoTransatlantic() {
               <h2 style={{ color: "#1F2937", fontSize: "28px", fontWeight: "800", margin: "0 0 16px 0" }}>Fourteen nights from Miami to Morocco to Barcelona</h2>
               <p style={{ color: "#4B5563", fontSize: "16px", lineHeight: "1.8", margin: "0 0 16px 0" }}>A true bucket list sailing. The Scarlet Lady crosses the Atlantic from Miami, stopping in the Canary Islands, Casablanca, and Valencia before ending in Barcelona. This is the kind of trip that changes how you think about travel.</p>
               <p style={{ color: "#4B5563", fontSize: "16px", lineHeight: "1.8", margin: 0 }}>The sea days are the feature, not the filler. Eight consecutive days at sea gives you time to actually unplug — no agenda, no schedule, just the Atlantic Ocean and everything the Scarlet Lady has to offer. All specialty restaurants, WiFi, and fitness classes are included. Gratuities are paid onboard separately.</p>
+              <figure style={{ margin: "28px 0 0 0" }}>
+                <img src="/photos/sunset-at-sea.webp" alt="Wide view of a pink and gold sunset over the open ocean from a cruise ship" loading="lazy" style={{ width: "100%", height: "auto", display: "block", borderRadius: "16px" }} />
+                <figcaption style={{ color: "#6B7280", fontSize: "13px", marginTop: "8px" }}>What a sea day looks like when it winds down.</figcaption>
+              </figure>
             </div>
 
             <div style={{ marginBottom: "48px" }}>

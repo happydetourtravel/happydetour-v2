@@ -177,6 +177,19 @@ export default function About() {
             restaurant included, no stuffy dress code. It is the cruise I wish more people knew
             about, and it is the one I know best.
           </Paragraph>
+          <figure className="py-4">
+            <img
+              src="/photos/scarlet-night-eric.webp"
+              alt="Eric Carney and a friend dressed in red for Scarlet Night on Virgin Voyages"
+              width={900}
+              height={1200}
+              loading="lazy"
+              className="w-full max-w-sm h-auto mx-auto rounded-2xl shadow-xl"
+            />
+            <figcaption className="text-sm text-gray-500 text-center mt-3">
+              Scarlet Night on Virgin Voyages. Yes, you wear red.
+            </figcaption>
+          </figure>
           <Paragraph>
             Not a Virgin person? No problem. I also book Royal Caribbean, Norwegian, MSC, and
             Carnival, and I have sailed every one of them myself. We will figure out which ship
