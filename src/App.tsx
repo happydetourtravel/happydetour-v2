@@ -84,7 +84,6 @@ export const routes: RouteRecord[] = [
       { path: 'contact', entry: 'src/pages/contact/page.tsx', lazy: () => import('./pages/contact/page').then((m) => ({ Component: m.default })) },
       { path: 'faq', entry: 'src/pages/faq/page.tsx', lazy: () => import('./pages/faq/page').then((m) => ({ Component: m.default })) },
       { path: 'links', entry: 'src/pages/links/page.tsx', lazy: () => import('./pages/links/page').then((m) => ({ Component: m.default })) },
-      { path: 'virgin', entry: 'src/pages/virgin/page.tsx', lazy: () => import('./pages/virgin/page').then((m) => ({ Component: m.default })) },
       { path: 'virgin/sisters-at-sea-2027', entry: 'src/pages/virgin/sisters-at-sea-2027/page.tsx', lazy: () => import('./pages/virgin/sisters-at-sea-2027/page').then((m) => ({ Component: m.default })) },
       { path: 'virgin/true-crime-voyage', entry: 'src/pages/virgin/true-crime-voyage/page.tsx', lazy: () => import('./pages/virgin/true-crime-voyage/page').then((m) => ({ Component: m.default })) },
       { path: 'virgin/holiday-sailings-2027', entry: 'src/pages/virgin/holiday-sailings-2027/page.tsx', lazy: () => import('./pages/virgin/holiday-sailings-2027/page').then((m) => ({ Component: m.default })) },

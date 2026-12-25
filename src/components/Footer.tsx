@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 // Quick links to the main pages, so people at the bottom of any page know where to go next
 const quickLinks = [
   { label: 'Virgin Voyages Guide', to: '/cruises/virgin-voyages' },
-  { label: 'Virgin Deals', to: '/virgin' },
   { label: 'Group Sailing', to: '/group/transatlantic-10-2027' },
   { label: 'About', to: '/about' },
   { label: 'Contact', to: 'sms:6308231253' },

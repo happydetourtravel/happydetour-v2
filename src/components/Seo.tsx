@@ -91,10 +91,6 @@ const PAGES: Record<string, PageInfo> = {
     title: 'Alaska & Hubbard Glacier Cruise, Aug 2027 | Virgin Voyages',
     description: 'Nine nights in Alaska from Seattle on Virgin Voyages Brilliant Lady, August 24, 2027. See the itinerary, starting prices, and cabin options.',
   },
-  '/virgin': {
-    title: 'Virgin Voyages Sailings | Happy Detour Travel',
-    description: 'Browse adults only Virgin Voyages sailings picked by Eric, your Virgin Voyages specialist from first question to back home.',
-  },
   '/virgin/sisters-at-sea-2027': {
     title: 'Sisters at Sea 2027 on Virgin Voyages | Happy Detour Travel',
     description: 'All four Virgin Voyages ships meet at sea in February 2027. Compare the sailings and starting prices, then talk it through with Eric.',
