@@ -13,3 +13,14 @@ body {
   background-color: #F9FAFB;
   color: #1F2937;
 }
+
+/* Sailing pages: on phones, put the price box under the details instead of off to the side */
+@media (max-width: 900px) {
+  [style*="1fr 360px"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 40px !important;
+  }
+  [style*="1fr 360px"] > * {
+    position: static !important;
+  }
+}

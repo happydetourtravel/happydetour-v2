@@ -354,7 +354,7 @@ export default function VirginVoyagesPage() {
           <img
             src="/firstmate-gold.png"
             alt="Virgin Voyages Certified First Mate Gold Tier"
-            className="h-24 md:h-32 w-auto mx-auto md:mx-0 opacity-95"
+            className="h-28 md:h-36 w-auto max-w-full object-contain mx-auto md:mx-0 bg-white rounded-xl p-2"
           />
           </div>
           <figure className="md:col-span-2 w-full max-w-xs md:max-w-sm mx-auto">
