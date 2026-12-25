@@ -3,10 +3,11 @@
 import { useParams, Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import { getPost } from '../../../lib/posts'
+import { SeoTags } from '../../../components/Seo'
 
 function formatDate(dateStr: string) {
   const date = new Date(dateStr)
-  return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
+  return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
 }
 
 export default function BlogPost() {
@@ -39,6 +40,7 @@ export default function BlogPost() {
   if (!post) {
     return (
       <main style={{ backgroundColor: '#F9FAFB', minHeight: '100vh', padding: '64px 24px', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <SeoTags path="/blog" title="Post not found | Happy Detour Travel" description="That post could not be found." hidden />
         <div style={{ maxWidth: '720px', margin: '0 auto' }}>
           <h1 style={{ color: '#1F2937' }}>Post not found</h1>
           <Link to="/blog" style={{ color: '#007298' }}>Back to Postcards & Updates</Link>
@@ -49,6 +51,13 @@ export default function BlogPost() {
 
   return (
     <main style={{ backgroundColor: '#F9FAFB', minHeight: '100vh', padding: '64px 24px', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <SeoTags
+        path={`/blog/${post.slug}`}
+        title={`${post.title} | Happy Detour Travel`}
+        description={post.excerpt}
+        image={post.image}
+        type="article"
+      />
       <div style={{ maxWidth: '720px', margin: '0 auto' }}>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '20px' }}>
