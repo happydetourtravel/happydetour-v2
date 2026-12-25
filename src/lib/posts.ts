@@ -244,7 +244,7 @@ export const POSTS: Post[] = [
 
       <p>Happy birthday, America. And happy Fourth of July to you and yours.</p>
 
-      <p>Eric<br/>Happy Detour Travel<br/>Real trips. Real value. Someone actually in your corner.<br/>happydetour.com | eric@happydetour.com | 747-333-8687</p>
+      <p>Eric<br/>Happy Detour Travel<br/>Real trips. Real value. Someone actually in your corner.<br/>happydetour.com | eric@happydetour.com | 630-823-1253</p>
     `,
   },
   {
@@ -1740,7 +1740,7 @@ export const POSTS: Post[] = [
 
       <h2>New number.</h2>
 
-      <p>My contact number changed. The new number is 747-333-8687. If you had my old number, please update it. That one is gone. You can text or call the new one anytime.</p>
+      <p>My contact number changed. You can reach me at 630-823-1253. If you have an older number for me, please update it. You can text or call anytime.</p>
 
       <h2>The tagline changed.</h2>
 
@@ -1774,7 +1774,7 @@ export const POSTS: Post[] = [
 
       <p>Thanks for following along.</p>
 
-      <p>Eric<br/>Happy Detour Travel<br/>happydetour.com | 747-333-8687<br/>@happydetourtravel</p>
+      <p>Eric<br/>Happy Detour Travel<br/>happydetour.com | 630-823-1253<br/>@happydetourtravel</p>
     `,
   },
   {
@@ -1815,7 +1815,7 @@ export const POSTS: Post[] = [
 
       <p>If you have questions about an upcoming cruise, or you are just cruise curious and want to talk through your options, reach out. I am always happy to help you sort through the moving pieces.</p>
 
-      <p>Eric<br/>Happy Detour Travel<br/>Real trips. Real value. Someone actually in your corner.<br/>happydetour.com | eric@happydetour.com | 747-333-8687</p>
+      <p>Eric<br/>Happy Detour Travel<br/>Real trips. Real value. Someone actually in your corner.<br/>happydetour.com | eric@happydetour.com | 630-823-1253</p>
     `,
   },
   {
@@ -1892,7 +1892,7 @@ export const POSTS: Post[] = [
 
       <p>Real trips. Real value. Someone actually in your corner.</p>
 
-      <p>Eric<br/>Happy Detour Travel<br/>happydetour.com | eric@happydetour.com | 747-333-8687<br/>@happydetourtravel</p>
+      <p>Eric<br/>Happy Detour Travel<br/>happydetour.com | eric@happydetour.com | 630-823-1253<br/>@happydetourtravel</p>
     `,
   },
 {
@@ -1996,7 +1996,7 @@ export const POSTS: Post[] = [
     <p>And if you want someone to help you think through it, that's what I do.</p>
     <p>I'm Eric. I run Happy Detour Travel out of Northeast Ohio. I've been on over twenty cruises, I've spent more than a hundred nights at sea, and I am certified across every major cruise line. I specialize in cruises and all-inclusive resorts through Sandals and Beaches.</p>
     <p>If you're planning a birthday trip, a group cruise, or any kind of milestone vacation and you want to talk through it honestly without pressure, reach out. Text me or email me and we'll figure out what makes sense for your situation.</p>
-    <p>Eric<br/>Happy Detour Travel<br/>Real trips. Real value. Someone actually in your corner.<br/>happydetour.com | eric@happydetour.com | 747-333-8687</p>
+    <p>Eric<br/>Happy Detour Travel<br/>Real trips. Real value. Someone actually in your corner.<br/>happydetour.com | eric@happydetour.com | 630-823-1253</p>
   `,
 },
   {

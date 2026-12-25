@@ -3,7 +3,7 @@
 
 export default function Page() {
 
-  const textHref = `sms:7473338687&body=${encodeURIComponent("Hi Eric, I saw the Mexican Riviera Halloween cruise on Virgin Voyages and want to know more.")}`;
+  const textHref = `sms:6308231253&body=${encodeURIComponent("Hi Eric, I saw the Mexican Riviera Halloween cruise on Virgin Voyages and want to know more.")}`;
   const emailHref = `mailto:eric@happydetour.com?subject=${encodeURIComponent("Mexican Riviera Halloween Cruise 2027")}&body=${encodeURIComponent("Hi Eric, I am interested in the Mexican Riviera Halloween group sailing on Brilliant Lady departing October 23, 2027. Can you send me the details?")}`;
 
   return (
@@ -141,7 +141,7 @@ export default function Page() {
                 Eric Carney &middot; Happy Detour Travel
               </p>
               <p className="text-xs text-gray-400 leading-relaxed">
-                20+ personal cruises &middot; Virgin Voyages Gold First Mate &middot; Northeast Ohio &middot; 747-333-8687
+                20+ personal cruises &middot; Virgin Voyages Gold First Mate &middot; Northeast Ohio &middot; 630-823-1253
               </p>
             </div>
           </div>

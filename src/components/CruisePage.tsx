@@ -108,7 +108,7 @@ export default function CruisePage({
           {contactOpen && (
             <div className="absolute bottom-full mb-2 left-0 bg-white border rounded-xl shadow-lg overflow-hidden z-10 w-52">
               <a
-                href="sms:7473338687"
+                href="sms:6308231253"
                 className="block px-5 py-3 hover:bg-gray-50 text-gray-700"
               >
                 Send a Text

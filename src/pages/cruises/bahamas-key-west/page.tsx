@@ -115,7 +115,7 @@ export default function BahamasKeyWest() {
                   <button onClick={() => setContactOpen(!contactOpen)} style={{ display: "block", width: "100%", textAlign: "center", backgroundColor: "#F9FAFB", color: "#007298", padding: "12px 16px", borderRadius: "8px", fontWeight: "600", fontSize: "14px", border: "1px solid #E5E7EB", cursor: "pointer" }}>Contact Eric</button>
                   {contactOpen && (
                     <div style={{ position: "absolute", bottom: "100%", left: 0, right: 0, backgroundColor: "white", border: "1px solid #E5E7EB", borderRadius: "8px", boxShadow: "0 4px 16px rgba(0,0,0,0.1)", overflow: "hidden", marginBottom: "4px" }}>
-                      <a href="sms:7473338687" style={{ display: "block", padding: "12px 16px", color: "#374151", textDecoration: "none", fontSize: "14px", borderBottom: "1px solid #F3F4F6" }}>Send a Text</a>
+                      <a href="sms:6308231253" style={{ display: "block", padding: "12px 16px", color: "#374151", textDecoration: "none", fontSize: "14px", borderBottom: "1px solid #F3F4F6" }}>Send a Text</a>
                       <a href="mailto:eric@happydetour.com" style={{ display: "block", padding: "12px 16px", color: "#374151", textDecoration: "none", fontSize: "14px" }}>Send an Email</a>
                     </div>
                   )}
