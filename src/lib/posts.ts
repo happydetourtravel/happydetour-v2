@@ -19,166 +19,150 @@ export const POSTS: Post[] = [
     date: '2026-12-25',
     tag: 'Behind the Brand',
     image: '/photos/sunset-at-sea.webp',
-    excerpt: 'Merry Christmas from me to you. Some people nap while they wait for Christmas dinner. I fixed my website. Here is what changed, and a thank you I really mean.',
+    excerpt: 'Merry Christmas from me to you. I fixed my website while I waited for dinner, looked back at my first nine months, and have a thank you I really mean.',
     content: `
       <p>Merry Christmas, everybody.</p>
 
-      <p>I had some time to fill before dinner today. A normal person would have taken a nap. Maybe watched a movie. I opened my laptop and started working on my website.</p>
+      <p>So I had some time before Christmas dinner today. A normal person would've taken a nap. I opened my laptop and started working on my website.</p>
 
-      <p>I know. But stay with me, because it turned into a pretty good day. I got a lot done, I learned a few things, and somewhere in the middle of it I ended up looking through my cruise photos and feeling very thankful.</p>
+      <p>It turned into a pretty good day. I got a lot done, I learned a few things, and I ended up looking through my cruise photos and feeling very thankful.</p>
 
-      <p>So here's what I did today while I waited for dinner, in plain English, and a thank you at the end that I really mean.</p>
+      <p>So here's what I did today, a look back at my first nine months in business, and a thank you at the end that I really mean.</p>
 
       <p>Grab a cookie. Get comfy.</p>
 
       <h2>It started with an email</h2>
 
-      <p>Somebody I don't know sent me a message about happydetour.com. They said the story was strong and the reviews were strong, and that people clearly trust me. That was nice to read.</p>
+      <p>Somebody I don't know sent me a message about happydetour.com. They said the story and the reviews were strong, and that people clearly trust me. That was nice to read.</p>
 
-      <p>Then came the "but."</p>
+      <p>Well, here comes the part I didn't want to hear.</p>
 
-      <p>They said a few things on the site were quietly working against me. Every page had the same title. There was no way to tell who was visiting. And most of the photos could have belonged to any travel agency in the country, even though my whole pitch is that you get a real person.</p>
+      <p>They said every page on my site had the same title. There was no way to tell who was visiting. And most of the photos could've belonged to any travel agency in the country.</p>
 
       <p>My first thought was, ouch.</p>
 
       <p>My second thought was, well, they're kind of right.</p>
 
-      <p>I could have closed the email and gone back to my day. I also could have panicked and paid somebody to fix everything. Instead I decided to check if it was true first, and then fix it one piece at a time.</p>
+      <p>I didn't want to panic and pay somebody to fix everything. So I checked if it was true first, and then I fixed it one piece at a time.</p>
 
-      <p>That's how I try to handle travel too, by the way. Slow down. Find out what's actually true. Then make a decision. It works for cruise deals and it works for websites.</p>
-
-      <h2>Problem one: Google thought every page was my home page</h2>
+      <h2>Google thought every page was my home page</h2>
 
       <p>This was the big one, and it was worse than the email said.</p>
 
-      <p>When you visit my site, you see the right page. You click About, you get About. You click a blog post, you get the blog post. Everything looks fine.</p>
+      <p>When you visit my site, you see the right page. But behind the scenes, all 55 pages on my site's list were handing Google the same thing. A copy of my home page.</p>
 
-      <p>But Google doesn't look at a website the way you do. It reads the page behind the page. And behind the scenes, all 55 pages on my site's list were handing Google the exact same thing: a copy of my home page.</p>
+      <p>My Virgin Voyages guide. My packing list. The post I wrote from the middle of the Atlantic at almost midnight. To Google, those may have all looked like the same page.</p>
 
-      <p>Think about that for a second. The Virgin Voyages guide I worked so hard on. The packing list. The post I wrote from the middle of the Atlantic Ocean at almost midnight. To Google, those may have all looked like the same page, over and over.</p>
-
-      <p>It would be like writing a stack of Christmas cards, a different note in each one, and then finding out the post office delivered the same card to every house.</p>
-
-      <p>The strange part is that I hadn't written anything wrong. The pages were there. One setting was sending every address to the front door. One line.</p>
-
-      <h3>How it got fixed</h3>
+      <p>And it came down to one setting. One line.</p>
 
       <p>I'll be honest with you, I'm not a web developer. I had AI help me with the code and the checking. My job was to ask questions, make the decisions, and do the clicking.</p>
 
       <p>And the clicking had its moments. At one point GitHub, which is where my website files live, told me uploads were disabled. I figured something was broken. Nothing was broken. I wasn't signed in.</p>
 
-      <p>Later I had to search a page of code for my own name, and it came back with zero results. I had put an extra space in the search. My name was sitting right there on line one the whole time, looking at me.</p>
+      <p>Later I had to search a page of code for my own name, and it came back with zero results. I'd put an extra space in the search. My name was right there on line one the whole time.</p>
 
-      <p>If you've ever stood in your kitchen looking for the phone you're holding, you know exactly how that felt.</p>
+      <p>If you've ever looked for your phone while you're holding it, you know exactly how that felt.</p>
 
-      <p>But it worked. Now every page has its own name and its own description, and every blog post shows up as itself. It'll take Google some time to come back around and notice. That's fine. I'm patient. Mostly.</p>
+      <p>But it worked. Now every page and every blog post shows up as itself. It'll take Google some time to notice, and that's fine.</p>
 
-      <h2>Problem two: I had no idea who was stopping by</h2>
+      <h2>I had no idea who was stopping by</h2>
 
-      <p>I've been writing these posts and building these pages since March, and I couldn't have told you which ones people actually read. I was guessing.</p>
+      <p>I've been writing these posts since March, and I couldn't have told you which ones people actually read. I was guessing.</p>
 
-      <p>So today I added a simple visitor counter. It tells me how many people came by, which pages they looked at, and roughly how they found me.</p>
+      <p>So I added a simple visitor counter. It shows me how many people came by and which pages they looked at. I'm not trying to follow anybody around the internet. I just want to know what helps, so I can write more of it.</p>
 
-      <p>That's all I wanted. I'm not trying to follow anybody around the internet. You know how you look at one pair of shoes and then those shoes chase you for three weeks? I don't want to be the shoes.</p>
-
-      <p>I just want to know what helps. If people are reading the packing list, I'll write more like that. If nobody is reading something I spent a whole weekend on, well, I'd like to know that too. It might sting a little, but I'd like to know.</p>
-
-      <h2>Problem three: the photos</h2>
+      <h2>The photos</h2>
 
       <p>This was my favorite part of the day.</p>
 
-      <p>The email said my photos looked like they could belong to any agency. And when I looked at the site with fresh eyes, I got it. Pretty beaches. Pretty skylines. Not a lot of me.</p>
+      <p>The email said my photos looked like they could belong to any agency. And when I actually looked at my website, they were right. Pretty beaches. Pretty skylines. Not a lot of me.</p>
 
-      <p>Which is silly, because I have a phone full of real ones. I spent two weeks this October on Virgin Voyages' Scarlet Lady, sailing from Barcelona to Miami with some of my favorite people. I have pictures of everything.</p>
+      <p>Which is silly, because I've got a phone full of real ones. I spent two weeks this October on Virgin Voyages' Scarlet Lady, sailing from Barcelona to Miami with some of my favorite people.</p>
 
       <p>So I went digging.</p>
 
       <img src="/photos/virgin-red-hammock.webp" alt="Feet up in a red balcony hammock on Virgin Voyages, looking out at the ocean" loading="lazy" style="max-width: 460px; margin-left: auto; margin-right: auto;" />
-      <p class="caption">This one is now at the top of my Virgin Voyages guide.</p>
+      <p class="caption">This one's now at the top of my Virgin Voyages guide.</p>
 
-      <p>Look at that. That's not a stock photo. Those are real feet, in real socks, in a real red hammock, with nothing but water on the other side of the rail.</p>
-
-      <p>If you want to understand why people fall in love with a balcony on Virgin, I could write you five paragraphs. Or I could just show you that.</p>
-
-      <h3>Dinner with friends</h3>
+      <p>That's not a stock photo. That's a real hammock on a real balcony, with nothing but water on the other side of the rail.</p>
 
       <img src="/photos/dinner-extra-virgin.webp" alt="Three friends smiling at a table with menus at Extra Virgin, the Italian restaurant on Virgin Voyages" loading="lazy" />
       <p class="caption">Dinner at Extra Virgin, the Italian restaurant onboard.</p>
 
-      <p>This one got me a little.</p>
+      <p>This is probably one of my favorite pictures from the entire cruise.</p>
 
-      <p>It's just a dinner. Menus on the table, everybody smiling, a round window with the ocean behind it. Nobody was doing anything special. And it's one of my favorite pictures from the whole trip.</p>
+      <p>It's just a dinner. Nobody was doing anything special. But the best part of that trip was sitting at the table long after the plates were gone, just talking.</p>
 
-      <p>I wrote about this when I was on the ship. The best part of a long sailing isn't the port you were most excited about. It's the dinner that was supposed to take an hour and took three. It's sitting there after the plates are gone because nobody wants to be the first one to stand up.</p>
-
-      <p>That feels like a very Christmas kind of thing to say, doesn't it?</p>
-
-      <h3>And then there's Scarlet Night</h3>
+      <p>Looking back, it's moments like these that I really appreciate.</p>
 
       <img src="/photos/scarlet-night-eric.webp" alt="Eric Carney and a friend dressed in red for Scarlet Night on Virgin Voyages" loading="lazy" style="max-width: 460px; margin-left: auto; margin-right: auto;" />
       <p class="caption">Scarlet Night. Yes, you wear red. Yes, I committed.</p>
 
-      <p>If you've never heard of it, Scarlet Night is the big party on Virgin Voyages. Everybody wears red. The ship glows. There's a giant octopus by the pool. I'm not going to explain the octopus. You just have to be there.</p>
+      <p>And then there's Scarlet Night. It's the big party on Virgin Voyages. Everybody wears red, and there's a giant octopus by the pool. I'm not going to explain the octopus. You just have to be there.</p>
 
-      <p>I went with the red vest and the bow tie, and I have no regrets.</p>
-
-      <p>That photo is on my About page now. If you're going to trust somebody with your vacation, you should know what he looks like when he's having fun on one.</p>
+      <p>I went with the red vest and the bow tie, and I have no regrets. That photo's on my About page now.</p>
 
       <h2>Then I found one more problem</h2>
 
-      <p>This is how websites work. You fix three things and find a fourth.</p>
+      <p>After the photos went up, I had the pages checked on a phone screen. On six of my sailing pages, the box with the price and the booking button was sliding right off the side.</p>
 
-      <p>After the photos went up, I had the pages checked on a phone screen. Most of them looked great. But on six of my sailing pages, the box with the price and the booking button was sliding right off the side of the screen.</p>
+      <p>So if you ever looked at my Alaska page on your phone and wondered where the price was, I'm sorry. It's fixed now.</p>
 
-      <p>So if you ever looked at my Alaska page on your phone and wondered where the price was, I'm sorry. It was there. It was just hiding in the next room.</p>
-
-      <p>Nobody ever told me. That's the part I keep thinking about. People don't usually write to say, "Hey, I couldn't find the button." They just leave. I would have too.</p>
-
-      <p>It's fixed now. All six pages fit your phone, and the price is right where it should be.</p>
-
-      <p>So that was my afternoon. The email stung for about a minute, and then I was glad I got it. But if somebody had handed me that whole list at once, I would have gone and taken the nap.</p>
+      <p>So that was my afternoon. The email stung for about a minute, and then I was glad I got it. But if somebody had handed me that whole list at once, I would've gone and taken the nap.</p>
 
       <h2>Why I bothered on Christmas</h2>
 
-      <p>Fair question. Nobody was making me.</p>
+      <p>I tell people that when they work with me, they get a real person. My website should feel that way too. It should be me, my friends, and the places we've actually been.</p>
 
-      <p>Here's the thing. I tell people that when they work with me, they get a real person. Someone who answers. Someone who has been on the ship. Someone actually in their corner.</p>
+      <p>And I work a full time job, so I don't get a lot of quiet hours. When one shows up, even on a holiday, part of me gets excited.</p>
 
-      <p>If I'm going to say that, my website should feel that way too. It shouldn't be a bunch of stock photos of a beach I've never stood on. It should be me, my friends, and the places we've actually been.</p>
+      <p>For once, I'm building something for myself.</p>
 
-      <p>And I'll tell you something else. I work a full time job, and I build this around it. I don't get a lot of quiet hours. When one shows up, even on a holiday, part of me gets excited. This doesn't feel like work to me in the same way.</p>
+      <h2>My first nine months as a travel advisor</h2>
 
-      <p>It feels like building something.</p>
+      <p>Happy Detour Travel became official on March 13, 2026. A lot has happened since then.</p>
 
-      <h2>Now the part that matters</h2>
+      <p>I booked my first official clients. I still remember seeing those confirmation emails sitting in my inbox. It's one thing to build a website. It's another thing when somebody trusts you with their trip.</p>
 
-      <p>I can talk about websites and cruise ships all day. But it's Christmas, so let me say this.</p>
+      <p>I took my first Virgin Voyages sailing, and I went big. Fourteen nights. Spain, Morocco, the Canary Islands, and then eight days of nothing but ocean.</p>
 
-      <p>Thank you.</p>
+      <p>And I met Karen, who I wrote a whole section about in my <a href="/blog/scarlet-lady-transatlantic-notes-from-the-middle-of-the-atlantic">last post</a> because she earned it. She's one of the funniest people I've ever shared a table with. I got on that ship with three friends and left with four.</p>
 
-      <p>If you booked a trip with me this year, thank you. You handed me something important. Your time off, your money, and usually a trip you'd been thinking about for a long time. I don't take that lightly.</p>
+      <h3>There were some misses too</h3>
+
+      <p>I built a page for solo sailors, felt really good about it, and then never told anyone it existed. By the time I came back around, most of the ships had already left. I ended up deleting the whole thing.</p>
+
+      <p>I tried out a chatbot and decided it wasn't for me. I tried to set up an email list and spent more time fighting with it than using it.</p>
+
+      <p>I'm not embarrassed by any of that. Okay, maybe a little. But I'd rather try something and miss than sit around wondering.</p>
+
+      <h3>What's next</h3>
+
+      <p>Next Halloween I'm sailing on Scarlet Lady again, from Barcelona to San Juan, and this time I'm bringing a <a href="/group/transatlantic-10-2027">group</a> with me. I'm already planning my costume.</p>
+
+      <p>I also want to make a video, so you can hear my voice and see if I'm somebody you'd want to plan a trip with. I've been putting that one off. You can hold me to it.</p>
+
+      <h2>Most importantly, I want to say thank you</h2>
+
+      <p>If you booked a trip with me this year, thank you. You trusted me with your vacation, and that means more to me than you know.</p>
 
       <p>If you asked me a question and never booked anything, thank you too. I mean that. I like the conversations, and I'm glad you felt okay asking.</p>
 
-      <p>If you read these posts, shared one, joined the <a href="https://www.facebook.com/groups/somuchtosea">So Much to Sea</a> group, or told a friend, "Hey, I know a guy," you helped me more than you know. That's how a business like mine grows. One person telling another person.</p>
+      <p>If you read these posts, joined the <a href="https://www.facebook.com/groups/somuchtosea">So Much to Sea</a> group, or told a friend about me, you helped me a lot.</p>
 
-      <p>And to my friends, the ones in those photos and the ones who weren't on that ship, thank you for sitting at the table long after dinner is over.</p>
+      <p>And to my friends, the ones in those photos and the ones who weren't on that ship, thank you for sitting at the table with me.</p>
 
-      <h3>Wherever you are today</h3>
-
-      <p>If your house is loud and full right now, enjoy every minute of it. Even the uncle. Especially the uncle.</p>
+      <p>If your house is loud and full right now, enjoy every minute of it.</p>
 
       <p>If you're working today, thank you. I work in retail, so I know what this season asks of people. I hope somebody saved you a plate.</p>
 
-      <p>And if today is a quiet one, or a hard one, I hope you find something good in it. A phone call. A walk. A movie you've seen twenty times. You don't have to feel merry on a schedule. You're welcome here either way.</p>
+      <p>And if today's a quiet one, or a hard one, I hope you find something good in it. I also know Christmas isn't a happy day for everyone, and that's okay. You're welcome here either way.</p>
 
       <h2>Okay, dinner time</h2>
 
       <p>I'm going to close this laptop now. The website will still be there tomorrow.</p>
 
-      <p>Take a picture today, even a bad one. Take one of the table, the people, and the mess. A year from now you might be scrolling through your phone looking for something else, and you'll stop on it, and you'll be so glad you have it. That's what happened to me this afternoon.</p>
-
-      <p>And if you catch yourself daydreaming about a ship somewhere between dessert and the dishes, I get it. I'll be here when you're ready to talk. No rush.</p>
+      <p>Take a picture today, even a bad one. A year from now you'll be scrolling through your phone looking for something else, and you'll be so glad you have it. That's what happened to me this afternoon.</p>
 
       <p>Go eat.</p>
 
