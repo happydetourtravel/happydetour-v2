@@ -324,7 +324,8 @@ export default function VirginVoyagesPage() {
             backgroundSize: "60px 60px"
           }}
         />
-        <div className="relative max-w-3xl mx-auto">
+        <div className="relative max-w-5xl mx-auto grid md:grid-cols-5 gap-8 md:gap-12 items-center">
+          <div className="md:col-span-3 md:text-left">
           <p className="text-xs uppercase tracking-widest mb-3" style={{ color: VV_GOLD }}>Your Virgin Voyages Guide</p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold mb-3 leading-tight">Virgin Voyages</h1>
           <p className="text-base md:text-xl text-red-100 mb-4 leading-relaxed">
@@ -333,7 +334,7 @@ export default function VirginVoyagesPage() {
           <p className="text-xs md:text-base text-red-200 mb-6">
             Everything you need to know before you sail, put together by Eric, your Happy Detour Travel advisor and Virgin Voyages First Mate Gold certified agent.
           </p>
-          <div className="flex flex-wrap justify-center gap-3 mb-8">
+          <div className="flex flex-wrap justify-center md:justify-start gap-3 mb-8">
             <button
               onClick={() => goToTab("optimizer")}
               className="vv-btn px-5 py-3 rounded-lg font-bold text-sm border border-transparent"
@@ -353,8 +354,19 @@ export default function VirginVoyagesPage() {
           <img
             src="/firstmate-gold.png"
             alt="Virgin Voyages Certified First Mate Gold Tier"
-            className="h-28 md:h-40 w-auto mx-auto opacity-95"
+            className="h-24 md:h-32 w-auto mx-auto md:mx-0 opacity-95"
           />
+          </div>
+          <figure className="md:col-span-2 w-full max-w-xs md:max-w-sm mx-auto">
+            <img
+              src="/photos/virgin-red-hammock.webp"
+              alt="Feet up in a red balcony hammock on Virgin Voyages, looking out at the ocean"
+              width={900}
+              height={1200}
+              className="w-full h-auto rounded-2xl shadow-2xl"
+            />
+            <figcaption className="text-xs text-red-100 mt-3">Feet up, hammock swaying, nothing but ocean.</figcaption>
+          </figure>
         </div>
       </div>
 
@@ -446,6 +458,16 @@ export default function VirginVoyagesPage() {
           <section>
             <h2 className="text-xl md:text-3xl font-bold mb-2" style={{ color: VV_DARK }}>Fare Types: Lock It In, Base, Essential, Premium</h2>
             <p className="text-gray-500 text-sm mb-6">When you book Virgin Voyages, you pick a cabin and then a fare. Same ship, same food, same fun. The fare decides your WiFi speed, how early you can book dining, and what happens if your plans change.</p>
+
+            <figure className="mb-6">
+              <img
+                src="/photos/virgin-balcony-cabin.webp"
+                alt="Virgin Voyages balcony cabin with a bed, desk, and a hammock out on the balcony"
+                loading="lazy"
+                className="w-full max-w-md h-auto mx-auto rounded-2xl shadow-md"
+              />
+              <figcaption className="text-xs text-gray-500 text-center mt-2">A real balcony cabin, hammock and all.</figcaption>
+            </figure>
 
             {/* Always included, every fare */}
             <div className="rounded-2xl p-5 mb-6 text-white" style={{ background: `linear-gradient(135deg, ${VV_DARK}, ${VV_RED})` }}>
@@ -725,6 +747,16 @@ export default function VirginVoyagesPage() {
           <section>
             <h2 className="text-xl md:text-3xl font-bold mb-2" style={{ color: VV_DARK }}>Dining Onboard</h2>
             <p className="text-gray-500 text-sm mb-6">Every restaurant is included in your fare. You book your reservations ahead of time through the Sailor app and show up ready to eat.</p>
+
+            <figure className="mb-6">
+              <img
+                src="/photos/dinner-extra-virgin.webp"
+                alt="Three friends smiling at a table with menus at Extra Virgin, the Italian restaurant on Virgin Voyages"
+                loading="lazy"
+                className="w-full h-auto rounded-2xl shadow-md"
+              />
+              <figcaption className="text-xs text-gray-500 text-center mt-2">Dinner with friends at Extra Virgin.</figcaption>
+            </figure>
 
             {[
               { name: "The Wake", type: "Steakhouse", description: "Located at the stern of the ship with panoramic ocean views. The Wake is the upscale steakhouse experience on Virgin Voyages. Think dry aged cuts, a wine list, and a dinner that feels like a proper occasion. This one books up fast so reserve it early in the Sailor app." },
