@@ -3,6 +3,7 @@ import type { RouteRecord } from 'vite-react-ssg';
 import { Outlet, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import Seo from './components/Seo';
 import { ClerkReadyContext } from './components/ClerkReady';
 
 // Sign-in pages that need Clerk. They show "Loading..." until Clerk is ready.
@@ -26,6 +27,7 @@ function Layout() {
   // The page always renders now, so search engines and ChatGPT can read it
   const body = (
     <ClerkReadyContext.Provider value={clerkReady}>
+      <Seo />
       <div className="flex flex-col min-h-screen">
         <Header />
         {needsClerk && !clerkReady ? (
@@ -46,11 +48,24 @@ function Layout() {
   return <ClerkProvider publishableKey={publishableKey}>{body}</ClerkProvider>;
 }
 
+// Pages with no site header or footer
+function BarePage() {
+  return (
+    <>
+      <Seo />
+      <Outlet />
+    </>
+  );
+}
+
 export const routes: RouteRecord[] = [
   {
     path: '/cheri',
-    entry: 'src/cheri/page.tsx',
-    lazy: () => import('./cheri/page').then((m) => ({ Component: m.default })),
+    element: <BarePage />,
+    entry: 'src/App.tsx',
+    children: [
+      { index: true, entry: 'src/cheri/page.tsx', lazy: () => import('./cheri/page').then((m) => ({ Component: m.default })) },
+    ],
   },
   {
     path: '/',
@@ -84,7 +99,13 @@ export const routes: RouteRecord[] = [
       { path: 'cruises/royal-caribbean', entry: 'src/pages/cruiselines/royal/royalhome/page.tsx', lazy: () => import('./pages/cruiselines/royal/royalhome/page').then((m) => ({ Component: m.default })) },
       { path: 'cruises/carnival', entry: 'src/pages/cruiselines/carnival/carnivalhome/page.tsx', lazy: () => import('./pages/cruiselines/carnival/carnivalhome/page').then((m) => ({ Component: m.default })) },
       { path: 'blog', entry: 'src/pages/blog/index/page.tsx', lazy: () => import('./pages/blog/index/page').then((m) => ({ Component: m.default })) },
-      { path: 'blog/:slug', entry: 'src/pages/blog/post/page.tsx', lazy: () => import('./pages/blog/post/page').then((m) => ({ Component: m.default })) },
+      {
+        path: 'blog/:slug',
+        entry: 'src/pages/blog/post/page.tsx',
+        lazy: () => import('./pages/blog/post/page').then((m) => ({ Component: m.default })),
+        // Builds a real page for every post in posts.ts, so Google can read each one
+        getStaticPaths: () => import('./lib/posts').then((m) => m.POSTS.map((p) => `blog/${p.slug}`)),
+      },
       { path: 'group/transatlantic-10-2027', entry: 'src/pages/group/transatlantic-10-2027/page.tsx', lazy: () => import('./pages/group/transatlantic-10-2027/page').then((m) => ({ Component: m.default })) },
       { path: 'jsister', entry: 'src/pages/jsister/page.tsx', lazy: () => import('./pages/jsister/page').then((m) => ({ Component: m.default })) },
       { path: 'group/baja-halloween-2027', entry: 'src/pages/group/baja-halloween-2027/page.tsx', lazy: () => import('./pages/group/baja-halloween-2027/page').then((m) => ({ Component: m.default })) },
